@@ -1,0 +1,24 @@
+title: "Understanding, Building, and Teaching AI on Apple Silicon"
+description: "A 14-week course, from concepts, to MLX, to the classroom. Michigan State University, Spring 2027."
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+color_scheme: light
+search_enabled: true
+heading_anchors: true
+
+aux_links:
+  "Course repo (enrolled students)":
+    - "https://github.com/OWNER/REPO"
+
+footer_content: >-
+  Course materials by Aman Yadav, Michigan State University.
+  Licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>;
+  code under the MIT License.
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
