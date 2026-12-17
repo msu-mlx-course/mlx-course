@@ -1,0 +1,23 @@
+// Let the long course title wrap in the sidebar instead of being clipped,
+// and keep the scrolling menu below it.
+.site-title {
+  font-size: 1rem !important;
+  line-height: 1.3;
+  white-space: normal;
+  overflow: visible;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+@media (min-width: 50rem) {
+  .side-bar .site-header {
+    height: auto;
+    max-height: none;
+    min-height: 4rem;
+    flex: 0 0 auto;
+  }
+  .side-bar .site-nav {
+    overflow-y: auto;
+    flex: 1 1 auto;
+  }
+}

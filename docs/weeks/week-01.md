@@ -24,5 +24,3 @@ Complete the [install guide](../setup.html) before Thursday (about 45 minutes). 
 1. Run the setup check: [check_setup.py](../files/check_setup.py)
 2. Tokenizer probe: [tokenizer_probe.py](../files/tokenizer_probe.py)
 
-This is a test committ
-
