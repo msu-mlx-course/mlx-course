@@ -2,6 +2,7 @@
 title: "Week 13: Pedagogical Translation & Ethics Review"
 parent: Weeks
 nav_order: 13
+published: false   # change to true to release this week
 ---
 
 # Week 13: Pedagogical Translation & Ethics Review

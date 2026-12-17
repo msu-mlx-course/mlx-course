@@ -2,6 +2,7 @@
 title: "Week 14: Showcase, Critique, Reflection"
 parent: Weeks
 nav_order: 14
+published: false   # change to true to release this week
 ---
 
 # Week 14: Showcase, Critique, Reflection

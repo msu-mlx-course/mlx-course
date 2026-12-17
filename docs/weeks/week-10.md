@@ -2,6 +2,7 @@
 title: "Week 10: Custom Models On-Device: Core AI"
 parent: Weeks
 nav_order: 10
+published: false   # change to true to release this week
 ---
 
 # Week 10: Custom Models On-Device: Core AI

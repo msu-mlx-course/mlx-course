@@ -2,6 +2,7 @@
 title: "Week 8: Running LLMs Locally + Project Launch"
 parent: Weeks
 nav_order: 8
+published: false   # change to true to release this week
 ---
 
 # Week 8: Running LLMs Locally + Project Launch

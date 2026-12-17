@@ -2,6 +2,7 @@
 title: "Week 5: Shipping to a Device: Core ML"
 parent: Weeks
 nav_order: 5
+published: false   # change to true to release this week
 ---
 
 # Week 5: Shipping to a Device: Core ML

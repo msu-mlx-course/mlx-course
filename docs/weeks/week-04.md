@@ -2,6 +2,7 @@
 title: "Week 4: How Machines Learn: Data, Features, Training"
 parent: Weeks
 nav_order: 4
+published: false   # change to true to release this week
 ---
 
 # Week 4: How Machines Learn: Data, Features, Training

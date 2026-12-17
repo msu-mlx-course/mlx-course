@@ -2,6 +2,7 @@
 title: "Week 6: Inside a Language Model"
 parent: Weeks
 nav_order: 6
+published: false   # change to true to release this week
 ---
 
 # Week 6: Inside a Language Model

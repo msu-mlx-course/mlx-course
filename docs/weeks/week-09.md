@@ -2,6 +2,7 @@
 title: "Week 9: Adapting Models: Fine-Tuning & Adapters"
 parent: Weeks
 nav_order: 9
+published: false   # change to true to release this week
 ---
 
 # Week 9: Adapting Models: Fine-Tuning & Adapters

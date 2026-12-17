@@ -2,6 +2,7 @@
 title: "Week 7: MLX Fundamentals"
 parent: Weeks
 nav_order: 7
+published: false   # change to true to release this week
 ---
 
 # Week 7: MLX Fundamentals

@@ -2,6 +2,7 @@
 title: "Week 11: Evaluating Models"
 parent: Weeks
 nav_order: 11
+published: false   # change to true to release this week
 ---
 
 # Week 11: Evaluating Models

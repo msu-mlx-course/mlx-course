@@ -2,6 +2,7 @@
 title: "Week 12: Prompts, Tools, Guardrails"
 parent: Weeks
 nav_order: 12
+published: false   # change to true to release this week
 ---
 
 # Week 12: Prompts, Tools, Guardrails
