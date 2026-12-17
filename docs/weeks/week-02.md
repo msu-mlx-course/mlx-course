@@ -2,7 +2,7 @@
 title: "Week 2: Social, Ethical, Ecological Stakes"
 parent: Weeks
 nav_order: 2
-published: false   # change to true to release this week
+published: true   # change to true to release this week
 ---
 
 # Week 2: Social, Ethical, Ecological Stakes
