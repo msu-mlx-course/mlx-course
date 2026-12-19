@@ -15,6 +15,14 @@ nav_order: 1
 | **Pedagogy & ethics** | Whose intelligence counts? |
 | **Deliverable** | Setup check + reflection |
 
+## Reading
+
+Cave, S. (2020, February). The problem with intelligence: its value-laden history and the future of AI. In Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society (pp. 29-35).
+
+## Watch
+
+[Controversy of Intelligence](https://www.youtube.com/watch?v=9xTz3QjcloI): How psychology has defined, measured, and contested intelligence and IQ.
+
 ## Before Tuesday (async)
 
 Complete the [install guide](../setup.html) before Thursday (about 45 minutes). If you get stuck, take a screenshot of the error and bring it to studio; a stuck attempt with a screenshot counts as full prep.

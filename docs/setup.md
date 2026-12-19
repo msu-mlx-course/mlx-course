@@ -35,11 +35,11 @@ If your Mac says **Intel**, or you are on Windows or a Chromebook, do not instal
 
 Type each line in the grey boxes exactly, then press **Return**. You can copy and paste them from this page.
 
-## Step 1: Install Python 3.13 (10 min)
+## Step 1: Install Python 3.15 (10 min)
 
 Your Mac has an older Python built in, which is too old for MLX. You will install a newer one alongside it.
 
-1. Go to **python.org/downloads/macos** and download the latest **Python 3.13** "macOS 64-bit universal2 installer." (3.12 also works. Skip any "free-threaded" option.)
+1. Go to **python.org/downloads/macos** and download the latest **Python 3.15** "macOS 64-bit universal2 installer." (3.12 also works. Skip any "free-threaded" option.)
 2. Open the downloaded `.pkg` file and click through the installer with the default choices. Enter your Mac password when asked.
 3. When it finishes, a Finder window opens. Double-click **Install Certificates.command**. A Terminal window shows some text and says it is done; close it.
 4. Open **Terminal**: press Command + Space, type `Terminal`, press Return.
@@ -49,22 +49,22 @@ Your Mac has an older Python built in, which is too old for MLX. You will instal
 python3.13 --version
 ```
 
-You should see `Python 3.13.` followed by a number.
+You should see `Python 3.15.` followed by a number.
 
 {: .note }
-Type `python3.13`, not just `python3`. On some Macs plain `python3` opens a pop-up asking to install "command line developer tools." If that happens, click **Cancel**; you do not need it this week.
+Type `python3.15`, not just `python3`. On some Macs plain `python3` opens a pop-up asking to install "command line developer tools." If that happens, click **Cancel**; you do not need it this week.
 
 ## Step 2: Make your course environment (5 min)
 
 This creates a private folder of tools just for this course, plus a folder for your work.
 
 ```
-python3.13 -m venv ~/mlx-course
+python3.15 -m venv ~/mlx-course
 mkdir -p ~/mlx-course-work
 source ~/mlx-course/bin/activate
 ```
 
-The start of your Terminal line should now show **(mlx-course)**. That means the environment is on. While it is on, you can type `python` instead of `python3.13`.
+The start of your Terminal line should now show **(mlx-course)**. That means the environment is on. While it is on, you can type `python` instead of `python3.15`.
 
 ## Step 3: Install the course packages (5 to 10 min)
 
@@ -99,7 +99,7 @@ python check_setup.py
 The first run downloads the model (about 278 MB), so lines 1 to 6 appear quickly and line 7 may take a few minutes. A working setup looks like this (your version numbers may differ):
 
 ```
-1. Python: 3.13.x
+1. Python: 3.15.x
 2. Machine: arm64
 3. macOS: 14.x or higher
 4. MLX: 0.x
