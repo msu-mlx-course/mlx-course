@@ -23,22 +23,28 @@ nav_order: 1
 ### Before class (async)
 
 - Cave, S. (2020). The problem with intelligence. *AIES '20*. [Open PDF](https://www.aies-conference.com/2020/wp-content/papers/147.pdf)
-- Gould, *The Mismeasure of Man* (excerpt provided)
+
 
 ### In class
 
-*Session overview and slides will be posted here.*
+- [Controversy of Intelligence: Crash Course Psychology] (https://www.youtube.com/watch?v=9xTz3QjcloI)
+
+#### Discussion questions
+- What work is the word “intelligence” doing when we call a system “artificial intelligence”?
+- Historically, who got to define and measure intelligence — and who was harmed by those definitions?
+- If “intelligence” is value-laden, what values might be baked into today’s AI benchmarks and leaderboards?
+
 
 ## Day 2: Thu 1/21, studio lab
 
 ### Before class (async)
 
-Complete the [install guide](../setup.html) (about 45 minutes) and keep a jargon log of any terms you did not know. If you get stuck, take a screenshot of the error and bring it to studio; a stuck attempt with a screenshot counts as full prep.
 
 ### In class
 
-1. Run the setup check: [check_setup.py](../files/check_setup.py)
-2. Tokenizer probe: [tokenizer_probe.py](../files/tokenizer_probe.py)
+1. Complete the [install guide](../setup.html) (about 45 minutes)
+2. Run the setup check: [check_setup.py](../files/check_setup.py)
+3. Tokenizer probe: [tokenizer_probe.py](../files/tokenizer_probe.py)
 
 ### Due
 

@@ -1,7 +1,10 @@
 ---
+
+
 title: Install guide
 nav_order: 4
 ---
+{% comment %}
 
 # Install guide (Week 1)
 {: .no_toc }
@@ -147,3 +150,5 @@ Find the message you see in the left column. If nothing matches, screenshot it a
 | Line 7 is very slow | Close other apps and browser tabs, then rerun. |
 
 Need help before Thursday? Post your screenshot in the course discussion board under "Setup help."
+
+{% endcomment %}
