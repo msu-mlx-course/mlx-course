@@ -46,7 +46,7 @@ Your Mac has an older Python built in, which is too old for MLX. You will instal
 5. Check the install:
 
 ```
-python3.13 --version
+python3.15 --version
 ```
 
 You should see `Python 3.15.` followed by a number.
@@ -137,8 +137,8 @@ Find the message you see in the left column. If nothing matches, screenshot it a
 
 | What you see | What to do |
 |---|---|
-| `command not found: python3.13` | Python did not install. Rerun Step 1, then close and reopen Terminal. |
-| Pop-up about "command line developer tools" | Click Cancel. Use `python3.13`, not `python3`. |
+| `command not found: python3.15` | Python did not install. Rerun Step 1, then close and reopen Terminal. |
+| Pop-up about "command line developer tools" | Click Cancel. Use `python3.15`, not `python3`. |
 | `No matching distribution found for mlx` | The environment was made with the old Python (same fix if line 1 of the check shows 3.9). Run `rm -rf ~/mlx-course`, then redo Steps 2 and 3. |
 | `ModuleNotFoundError: No module named 'mlx'` | The environment is off. Run `source ~/mlx-course/bin/activate`, then try again. |
 | Line 2 says `x86_64` | Terminal is running in Intel mode. In Finder > Applications > Utilities, right-click Terminal > Get Info, uncheck "Open using Rosetta," reopen Terminal, redo Steps 2 to 4. |
