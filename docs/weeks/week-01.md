@@ -27,7 +27,7 @@ nav_order: 1
 
 ### In class
 
-- [Controversy of Intelligence: Crash Course Psychology] (https://www.youtube.com/watch?v=9xTz3QjcloI)
+- [Controversy of Intelligence: Crash Course Psychology](https://www.youtube.com/watch?v=9xTz3QjcloI)
 
 #### Discussion questions
 - What work is the word “intelligence” doing when we call a system “artificial intelligence”?
