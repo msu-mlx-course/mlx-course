@@ -27,6 +27,8 @@ nav_order: 1
 
 ### In class
 
+{% comment %}
+
 - [Controversy of Intelligence: Crash Course Psychology](https://www.youtube.com/watch?v=9xTz3QjcloI)
 
 #### Discussion questions
@@ -34,17 +36,24 @@ nav_order: 1
 - Historically, who got to define and measure intelligence — and who was harmed by those definitions?
 - If “intelligence” is value-laden, what values might be baked into today’s AI benchmarks and leaderboards?
 
+{% endcomment %}
 
 ## Day 2: Thu 1/21, studio lab
 
 ### Before class (async)
 
+- Sign out your MacBook laptop 
 
 ### In class
+
+{% comment %}
 
 1. Complete the [install guide](../setup.html) (about 45 minutes)
 2. Run the setup check: [check_setup.py](../files/check_setup.py)
 3. Tokenizer probe: [tokenizer_probe.py](../files/tokenizer_probe.py)
+
+{% endcomment %}
+
 
 ### Due
 
