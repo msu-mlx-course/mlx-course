@@ -8,21 +8,16 @@ nav_order: 2
 # Week 1, Day 2: Studio lab
 Thu 1/21 · [Week 1 overview](./)
 
+
+1. TOC
+{:toc}
+
 ## Before class (async)
 
 Check your MacBook meets the requirements or checkout get one from Dr. Yadav. 
 
-## In class
-
----
-title: "Week 1, Day 2: In-class activity"
-nav_exclude: true
----
-
-# Week 1, Day 2: In-class activity
+## In-class activity
 {: .no_toc }
-
-Thursday, January 21 · Studio lab
 
 Today you set up the tools we use all semester, then use them for the first time to ask a question from Tuesday: **whose intelligence counts?**
 
@@ -30,8 +25,6 @@ Today you set up the tools we use all semester, then use them for the first time
 
 **Work in pairs.** Where possible, pair one computing major with one education major. Take turns: one person types (driver), the other reads the steps aloud and watches for errors (navigator). Switch after each part.
 
-1. TOC
-{:toc}
 
 ---
 
@@ -39,16 +32,16 @@ Today you set up the tools we use all semester, then use them for the first time
 
 Follow the [install guide](../setup.html){:target="_blank"} on your own Mac, Steps 1 to 3. The short version is below. Type each line in Terminal and press Return.
 
-**Step 1.** Download and install **Python 3.13** from [python.org/downloads/macos](https://www.python.org/downloads/macos/){:target="_blank"}. When it finishes, double-click **Install Certificates.command** in the Finder window that opens. Then open Terminal and check:
+**Step 1.** Download and install **Python 3.15** from [python.org/downloads/macos](https://www.python.org/downloads/macos/){:target="_blank"}. When it finishes, double-click **Install Certificates.command** in the Finder window that opens. Then open Terminal and check:
 
 ```
-python3.13 --version
+python3 --version
 ```
 
 **Step 2.** Make your course environment and work folder:
 
 ```
-python3.13 -m venv ~/mlx-course
+python3.15 -m venv ~/mlx-course
 mkdir -p ~/mlx-course-work
 source ~/mlx-course/bin/activate
 ```
