@@ -30,7 +30,7 @@ Today you set up the tools we use all semester, then use them for the first time
 
 ## Part 1: Set up your tools (40 min)
 
-Follow the [install guide]({{ '/setup.html' | relative_url }}) on your own Mac, Steps 1 to 3. The short version is below. Type each line in Terminal and press Return.
+Follow the [install guide]({{ './setup.html' | relative_url }}) on your own Mac, Steps 1 to 3. The short version is below. Type each line in Terminal and press Return.
 
 **Step 1.** Download and install **Python 3.15** from [python.org/downloads/macos](https://www.python.org/downloads/macos/){:target="_blank"}. When it finishes, double-click **Install Certificates.command** in the Finder window that opens. Then open Terminal and check:
 
@@ -96,7 +96,7 @@ Line 7 is your model's answer to Tuesday's question: *define intelligence in one
 
 A language model does not read words. It reads **tokens**, small pieces of text. A sentence that splits into more tokens can cost more to process and may be handled less well. In this part you test whether the same sentence costs the same in every language.
 
-1. Download TEST [tokenizer_probe.py]({{ '/files/tokenizer_probe.py' | relative_url }})  {:target="_blank"} and move it into `~/mlx-course-work`.
+1. Download [tokenizer_probe.py]({{ '/files/tokenizer_probe.py' | relative_url }})  {:target="_blank"} and move it into `~/mlx-course-work`.
 2. Open it in a text editor. Add the sentence "Every child deserves a good teacher." in two to four more languages: languages you, your partner, your families, or local K-12 students speak. Ask a native or heritage speaker in the room if you can.
 3. Run it:
 
