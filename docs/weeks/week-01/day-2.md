@@ -30,7 +30,7 @@ Today you set up the tools we use all semester, then use them for the first time
 
 ## Part 1: Set up your tools (40 min)
 
-Follow the [install guide](../setup.html){:target="_blank"} on your own Mac, Steps 1 to 3. The short version is below. Type each line in Terminal and press Return.
+Follow the [install guide]({{ '/setup.html' | relative_url }}) on your own Mac, Steps 1 to 3. The short version is below. Type each line in Terminal and press Return.
 
 **Step 1.** Download and install **Python 3.15** from [python.org/downloads/macos](https://www.python.org/downloads/macos/){:target="_blank"}. When it finishes, double-click **Install Certificates.command** in the Finder window that opens. Then open Terminal and check:
 
