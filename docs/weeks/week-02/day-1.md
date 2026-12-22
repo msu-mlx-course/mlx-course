@@ -3,7 +3,7 @@ title: "Day 1 (Tue 1/26)"
 parent: "Week 2: Social, Ethical, Ecological Stakes"
 grand_parent: Weeks
 nav_order: 1
-published: false   # change to true to release
+published: true   # change to true to release
 ---
 
 # Week 2, Day 1: Concept and discussion
@@ -28,10 +28,10 @@ Plan on about 2.5 hours.
 
 No laptop needed. We will:
 
+- Discuss the reading
 - Compare benchmark audit findings
 - Check a set of claims about AI against the evidence
 - Trace what it took to make the model you ran last Thursday
-- Argue with the reading
 - Introduce the stakes memo
 
 ## Bring on Thursday
