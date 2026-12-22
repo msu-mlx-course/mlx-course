@@ -96,7 +96,7 @@ Line 7 is your model's answer to Tuesday's question: *define intelligence in one
 
 A language model does not read words. It reads **tokens**, small pieces of text. A sentence that splits into more tokens can cost more to process and may be handled less well. In this part you test whether the same sentence costs the same in every language.
 
-1. Download [tokenizer_probe.py]({{ '/files/tokenizer_probe.py' | relative_url }}).  {:target="_blank"} and move it into `~/mlx-course-work`.
+1. Download [tokenizer_probe.py]({{ '/files/tokenizer_probe.py' | relative_url }})  {:target="_blank"} and move it into `~/mlx-course-work`.
 2. Open it in a text editor. Add the sentence "Every child deserves a good teacher." in two to four more languages: languages you, your partner, your families, or local K-12 students speak. Ask a native or heritage speaker in the room if you can.
 3. Run it:
 
