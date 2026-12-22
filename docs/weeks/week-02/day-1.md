@@ -22,7 +22,9 @@ Plan on about 2.5 hours.
 3. **Finish the benchmark audit** from Week 1 and bring your notes.
 4. **Bring one claim about AI.** Find a sentence about what AI does, will do, or costs, from an ad, a news story, a school email, or a social post. Copy it word for word and note where you found it.
 
-**Optional videos:** [Bender and Hanna on *The AI Con*](https://www.youtube.com/watch?v=23vdS_RWpb4){:target="_blank"} · [Crawford's LSE lecture](https://www.youtube.com/watch?v=a7Tx-yHHEYo){:target="_blank"}
+**Optional videos:** 
+- [Bender and Hanna on *The AI Con*](https://www.youtube.com/watch?v=23vdS_RWpb4){:target="_blank"}
+- [Crawford's LSE lecture](https://www.youtube.com/watch?v=a7Tx-yHHEYo){:target="_blank"}
 
 ## In class
 
