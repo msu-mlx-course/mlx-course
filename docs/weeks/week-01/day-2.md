@@ -57,7 +57,7 @@ python -m pip install mlx-lm jupyterlab
 
 **Jargon log (both partners, while you wait).** Write down every word you did not know or could not explain to a friend (for example: Terminal, virtual environment, pip, package). For each one, write a one-sentence plain-language definition together. Keep the log; you will use it in your reflection.
 
-**Stuck?** Check the "If something goes wrong" table at the end of the [install guide]({{ '/setup.html' | relative_url }}). Still stuck after 5 minutes? Raise your hand. Getting stuck is useful information for this course, not a failure.
+**Stuck?** Check the "If something goes wrong" table at the end of the [install guide]({{ './setup.html' | relative_url }}). Still stuck after 5 minutes? Raise your hand. Getting stuck is useful information for this course, not a failure.
 
 ---
 
