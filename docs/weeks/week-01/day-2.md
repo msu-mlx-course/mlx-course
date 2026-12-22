@@ -10,7 +10,7 @@ Thu 1/21 · [Week 1 overview](./)
 
 ## Before class (async)
 
-Complete the [install guide](../../setup.html) (about 45 minutes) and keep a jargon log of any terms you did not know. If you get stuck, take a screenshot of the error and bring it to studio; a stuck attempt with a screenshot counts as full prep.
+Check your MacBook meets the requirements or checkout get one from Dr. Yadav. 
 
 ## In class
 
