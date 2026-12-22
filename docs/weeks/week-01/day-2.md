@@ -63,7 +63,7 @@ python -m pip install mlx-lm jupyterlab
 
 ## Part 2: Run the setup check (10 min)
 
-Download [check_setup.py](../files/check_setup.py){:target="_blank"}, then run:
+Download [check_setup.py](.../files/check_setup.py){:target="_blank"}, then run:
 
 ```
 mv ~/Downloads/check_setup.py ~/mlx-course-work/
