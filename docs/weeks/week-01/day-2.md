@@ -94,7 +94,7 @@ A language model does not read words. It reads **tokens**, small pieces of text.
 Work through the Part 3 cells in your notebook:
 
 1. Add the sentence "Every child deserves a good teacher." in two to four more languages: languages you, your partner, your families, or local K-12 students speak. Ask a native or heritage speaker in the room if you can. Run the cell.
-2. Run the next cell, copy its output, and paste it into the first empty row of the [class token table](#){:target="_blank"}. Add your names in the Pair column.
+2. Run the next cell, copy its output, and paste it into the first empty row of the [class token table](https://michiganstate-my.sharepoint.com/:x:/r/personal/ayadav_msu_edu/_layouts/15/Doc.aspx?sourcedoc=%7BACF05045-097A-4A3C-9DCA-4B3D52DA6F9C%7D&file=Week1_class_token_table.xlsx&action=default&mobileredirect=true&share=cQpFUPCsegk8Sp3KSz1S2m-cEgUDwJg9XVxflqJd9cmQ3j7o4A){:target="_blank"}. Add your information in column A, add names, leave column E alone.
 3. Ask the model the intelligence question in another language. Does the definition change?
 4. Answer the two questions in the notebook with your partner, and copy your jargon log into the table at the end.
 
