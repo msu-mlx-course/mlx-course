@@ -11,9 +11,16 @@ Tue 1/19 · [Week 1 overview](./)
 ## Before class (async)
 
 - Cave, S. (2020). The problem with intelligence. *AIES '20*. [Open PDF](https://www.aies-conference.com/2020/wp-content/papers/147.pdf)
-- Gould, *The Mismeasure of Man* (excerpt provided)
 
-## In class
+### In class
 
-*Session overview and slides will be posted here.*
+{% comment %}
 
+- [Controversy of Intelligence: Crash Course Psychology](https://www.youtube.com/watch?v=9xTz3QjcloI)
+
+#### Discussion questions
+- What work is the word “intelligence” doing when we call a system “artificial intelligence”?
+- Historically, who got to define and measure intelligence — and who was harmed by those definitions?
+- If “intelligence” is value-laden, what values might be baked into today’s AI benchmarks and leaderboards?
+
+{% endcomment %}
