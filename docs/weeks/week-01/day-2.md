@@ -10,7 +10,7 @@ nav_exclude: true
 
 Thursday, January 21 · Studio lab
 
-TEST- Today you set up the tools we use all semester, then use them for the first time to ask a question from Tuesday: **whose intelligence counts?** You will work in a Jupyter notebook and submit it before you leave.
+Today you set up the tools we use all semester, then use them for the first time to ask a question from Tuesday: **whose intelligence counts?** You will work in a Jupyter notebook and submit it before you leave.
 
 **Bring:** your Mac and charger, your Mac login password, and your exit ticket from Tuesday. No Apple silicon Mac? Tell the instructor at the start of class. You will get a loaner or a lab Mac.
 
