@@ -1,6 +1,8 @@
 ---
-title: "Week 1, Day 2: In-class activity"
-nav_exclude: true
+title: "Day 2 (Thu 1/21)"
+parent: 'Week 1: What Do We Mean by "Intelligence"?'
+grand_parent: Weeks
+nav_order: 2
 ---
 
 <!-- Keep your own front matter (the lines between the --- marks) if your page already has one. -->
