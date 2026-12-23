@@ -1,11 +1,16 @@
 ---
 title: "Day 2 (Thu 1/21)"
-parent: 'Week 1: What Do We Mean by "Intelligence"?'
+parent: "Week 1: What Do We Mean by \"Intelligence\"?"
 grand_parent: Weeks
 nav_order: 2
 ---
 
-<!-- Keep your own front matter (the lines between the --- marks) if your page already has one. -->
+# Week 1, Day 2: Studio lab
+Thu 1/21 · [Week 1 overview](./)
+
+
+1. TOC
+{:toc}
 
 # Week 1, Day 2: In-class activity
 {: .no_toc }
@@ -18,8 +23,6 @@ Today you set up the tools we use all semester, then use them for the first time
 
 **Work in pairs.** Where possible, pair one computing major with one education major. Take turns: one person types (driver), the other reads the steps aloud and watches for errors (navigator). Switch after each part. Each partner sets up their own Mac and submits their own notebook.
 
-1. TOC
-{:toc}
 
 ---
 
