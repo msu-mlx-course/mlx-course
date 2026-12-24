@@ -19,7 +19,8 @@ Plan on about 15 minutes, plus time to finish your reflection.
 2. **Check that JupyterLab still opens** on your Mac. The steps are in [Using JupyterLab]({{ '/jupyterlab.html' | relative_url }}). If something goes wrong, take a screenshot and bring it.
 3. **Bring** your Mac, your charger, and the claim you worked on Tuesday.
 
-Optional: Mitchell et al., ["Model Cards for Model Reporting"](https://arxiv.org/abs/1810.03993) (2019), the paper that proposed model cards.
+Read: 
+- Mitchell et al., ["Model Cards for Model Reporting"](https://arxiv.org/abs/1810.03993) (2019), the paper that proposed model cards.
 
 ## In class
 
