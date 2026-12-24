@@ -3,13 +3,13 @@ title: "Day 2 (Thu 1/28)"
 parent: "Week 2: Social, Ethical, Ecological Stakes"
 grand_parent: Weeks
 nav_order: 2
-published: true   # change to true to release
+published: false   # change to true to release
 ---
 
 # Week 2, Day 2: Studio lab
 Thu 1/28 · [Week 2 overview](./)
 
-A model card is a short document that comes with an AI model. Today you read the card for the model already on your Mac, test one thing it claims, and write the part it leaves out.
+A teacher asks you to build an AI tool that runs on a school Mac. Would you build it on the model you already have? Today you read its model card (the short document that comes with a model), test it for one school tool, and make the call.
 
 ## Before class
 
@@ -23,10 +23,10 @@ Optional: Mitchell et al., ["Model Cards for Model Reporting"](https://arxiv.org
 
 ## In class
 
-- Read the model card and mark what is stated, linked, or missing
+- Read the model card as a developer: what does it tell you, and what is missing?
 - Look at one table of test scores together
-- Test one claim about the model
-- Write a short "Limits and use" section for a real reader
+- Test the model for one tool: a **note translator** (notes home in a family's language) or a **math practice helper** (word problems with steps)
+- Decide whether you would build on it, and write a short note to the teacher
 
 ### Get today's notebook
 
@@ -47,7 +47,7 @@ Then start JupyterLab as you did last week and open `week02_day2.ipynb`.
 ## Due
 
 - **Today, before you leave:** upload `week02_day2.ipynb` to D2L. Each partner submits a copy.
-- **Stakes memo (500 to 700 words):** choose one claim about AI and write to a real person who has to act on it, such as a principal, a manager, or a parent. Use Bender & Hanna or Crawford, plus one source you found and read yourself. See D2L for the due date.
+- **Stakes memo (500 to 700 words):** choose one claim about AI and write to a real person who has to act on it. A claim about AI in schools, written to a teacher or principal, is a good choice. Use Bender & Hanna or Crawford, plus one source you found and read yourself. See D2L for the due date.
 
 A strong memo:
 
