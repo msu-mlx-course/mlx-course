@@ -19,8 +19,7 @@ Plan on about 2.5 hours.
 2. **Read one chapter** of Crawford, *Atlas of AI*. Mark one passage that changed how you picture AI.
    - Last names A to L: "Earth"
    - Last names M to Z: "Labor"
-3. **Finish the benchmark audit** from Week 1 and bring your notes.
-4. **Bring one claim about AI.** Find a sentence about what AI does, will do, or costs, from an ad, a news story, a school email, or a social post. Copy it word for word and note where you found it.
+3. **Bring one claim about AI.** Find a sentence about what AI does, will do, or costs, from an ad, a news story, a school email, or a social post. Copy it word for word and note where you found it.
 
 **Optional videos:** 
 - [Bender and Hanna on *The AI Con*](https://www.youtube.com/watch?v=23vdS_RWpb4){:target="_blank"}
@@ -31,7 +30,6 @@ Plan on about 2.5 hours.
 No laptop needed. We will:
 
 - Discuss the reading
-- Compare benchmark audit findings
 - Check a set of claims about AI against the evidence
 - Trace what it took to make the model you ran last Thursday
 - Introduce the stakes memo
