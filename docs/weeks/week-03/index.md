@@ -3,7 +3,7 @@ title: "Week 3: What Is (and Isn't) AI?"
 parent: Weeks
 nav_order: 3
 has_children: true
-published: false   # change to true to release
+published: true   # change to true to release
 ---
 
 # Week 3: What Is (and Isn't) AI?
